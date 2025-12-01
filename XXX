@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Timeline Gantt Chart</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        p {
+            text-align: center;
+            font-size: 16px;
+            color: #555;
+        }
+        iframe {
+            display: block;
+            margin: 20px auto;
+            border: none;
+            width: 90%;
+            height: 600px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Project Timeline Gantt Chart</h1>
+    <p>This interactive Gantt chart shows the project phases from December 2025 to May 2026.</p>
+    
+    <!-- Embed the chart using iframe -->
+    https://username.github.io/project-gantt-chart/gantt_chart_custom_plotly.html</iframe>
+</body>
+
